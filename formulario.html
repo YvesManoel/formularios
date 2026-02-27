@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Exercicio<br>Crie um formulário</h1>
+    <h2>Cadastro da Liga dos Programadores</h2>
+    
+    <label for="name">Nome:</label><br>
+    <input type="text" id="Nome" name="Nome" value="" required><br>
+    <label for="name">Email:</label><br>
+    <input type="text" id="Email" name="Email" value="" required><br>
+    <label for="password">Senha</label><br>
+    <input type="password" name="q" required>
+
+
+    <h1>Data de nascimento</h1>
+    <br><label for="birthday">Nascimento:</label>
+    <input type="date" id="birthday" name="birthday">
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <br><label for="imagem">Foto da identidade:</label>
+        <input type="file" id="imagem" name="imagem" accept="image/*">
+        <br><br>
+    
+        
+    </form>
+    <label for="Nacionalidade">Nacionalidade:</label>   
+    <input type="text" id="Nacionalidade" name="Nacionalidade" required>
+    
+    <form action="/submit_page" method="POST">
+        <br><label>Genêro:</label><br>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Homi</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Muié</label><br>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Prefiro não me submeter a isto</label><br>
+        
+    </form>
+    <form action="/submit_page" method="POST">
+        <br><label>Linguagens que você domina:</label><br>
+        <input type="radio" id="male" name="text" value="" required>
+        <label for="male">C++</label>
+        <input type="radio" id="female" name="text" value="">
+        <label for="female">Java</label>
+        <input type="radio" id="other" name="text" value="">
+        <label for="other">Python</label>
+        <input type="radio" id="other" name="text" value="">
+        <label for="other">JS</label>
+    </form>
+    <textarea name="message" style="width:300px; height:300px;">Por que você quer ser programador?
+
+        </textarea>
+    <br><button type="button" onclick="alert('Você está cadastrado')" >Enviar</button>
+    
+</body>
+</html>
